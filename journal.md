@@ -645,3 +645,4 @@
 - 2026-11-28 12:33 - perf: reduce payload size
 - 2026-11-28 13:42 - perf: optimize hot loop
 - 2026-11-28 14:14 - fix: close resource leak on error
+- 2026-11-28 15:02 - chore: final cleanup pass
