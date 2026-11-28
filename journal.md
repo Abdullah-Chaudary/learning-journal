@@ -648,3 +648,4 @@
 - 2026-11-28 15:02 - chore: final cleanup pass
 - 2026-11-28 16:15 - chore: rotate log files
 - 2026-11-28 16:45 - test: simulate slow network
+- 2026-11-28 17:06 - refactor: replace callbacks with promises
