@@ -649,3 +649,4 @@
 - 2026-11-28 16:15 - chore: rotate log files
 - 2026-11-28 16:45 - test: simulate slow network
 - 2026-11-28 17:06 - refactor: replace callbacks with promises
+- 2026-11-28 17:29 - fix: handle unicode filenames
