@@ -647,3 +647,4 @@
 - 2026-11-28 14:14 - fix: close resource leak on error
 - 2026-11-28 15:02 - chore: final cleanup pass
 - 2026-11-28 16:15 - chore: rotate log files
+- 2026-11-28 16:45 - test: simulate slow network
