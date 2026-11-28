@@ -644,3 +644,4 @@
 - 2026-11-27 18:24 - test: mock external service calls
 - 2026-11-28 12:33 - perf: reduce payload size
 - 2026-11-28 13:42 - perf: optimize hot loop
+- 2026-11-28 14:14 - fix: close resource leak on error
