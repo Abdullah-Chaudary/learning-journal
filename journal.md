@@ -652,3 +652,4 @@
 - 2026-11-28 17:29 - fix: handle unicode filenames
 - 2026-11-28 18:43 - docs: summarize weekly review
 - 2026-11-29 09:34 - test: add integration test for sync
+- 2026-11-29 10:03 - wip: rough draft of algorithm
