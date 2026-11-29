@@ -651,3 +651,4 @@
 - 2026-11-28 17:06 - refactor: replace callbacks with promises
 - 2026-11-28 17:29 - fix: handle unicode filenames
 - 2026-11-28 18:43 - docs: summarize weekly review
+- 2026-11-29 09:34 - test: add integration test for sync
