@@ -655,3 +655,4 @@
 - 2026-11-29 10:03 - wip: rough draft of algorithm
 - 2026-12-01 03:21 - build: cache intermediate artifacts
 - 2026-12-01 03:51 - chore: add .gitignore entries
+- 2026-12-01 04:33 - test: add integration test for sync
