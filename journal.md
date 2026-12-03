@@ -667,3 +667,4 @@
 - 2026-12-03 12:13 - build: cache intermediate artifacts
 - 2026-12-03 12:55 - style: sort imports alphabetically
 - 2026-12-03 13:39 - fix: correct timestamp formatting
+- 2026-12-03 14:02 - fix: guard against division by zero
