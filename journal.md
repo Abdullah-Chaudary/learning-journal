@@ -663,3 +663,4 @@
 - 2026-12-03 08:35 - feat: implement rate limiter
 - 2026-12-03 09:46 - wip: sync local branch state
 - 2026-12-03 10:44 - notes: log experiment results
+- 2026-12-03 11:44 - security: sanitize user input
