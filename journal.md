@@ -664,3 +664,4 @@
 - 2026-12-03 09:46 - wip: sync local branch state
 - 2026-12-03 10:44 - notes: log experiment results
 - 2026-12-03 11:44 - security: sanitize user input
+- 2026-12-03 12:13 - build: cache intermediate artifacts
