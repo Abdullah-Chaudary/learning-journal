@@ -672,3 +672,4 @@
 - 2026-12-03 15:39 - refactor: move constants to config
 - 2026-12-03 16:23 - feat: expose new utility function
 - 2026-12-04 09:36 - perf: batch DB writes
+- 2026-12-04 10:05 - style: sort imports alphabetically
