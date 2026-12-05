@@ -675,3 +675,4 @@
 - 2026-12-04 10:05 - style: sort imports alphabetically
 - 2026-12-05 12:52 - style: align chained calls
 - 2026-12-05 13:52 - feat: add dry-run mode
+- 2026-12-05 15:07 - refactor: consolidate type guards
