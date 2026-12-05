@@ -673,3 +673,4 @@
 - 2026-12-03 16:23 - feat: expose new utility function
 - 2026-12-04 09:36 - perf: batch DB writes
 - 2026-12-04 10:05 - style: sort imports alphabetically
+- 2026-12-05 12:52 - style: align chained calls
