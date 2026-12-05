@@ -676,3 +676,4 @@
 - 2026-12-05 12:52 - style: align chained calls
 - 2026-12-05 13:52 - feat: add dry-run mode
 - 2026-12-05 15:07 - refactor: consolidate type guards
+- 2026-12-05 16:01 - chore: bump base image tag
