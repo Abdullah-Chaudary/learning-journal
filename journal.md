@@ -674,3 +674,4 @@
 - 2026-12-04 09:36 - perf: batch DB writes
 - 2026-12-04 10:05 - style: sort imports alphabetically
 - 2026-12-05 12:52 - style: align chained calls
+- 2026-12-05 13:52 - feat: add dry-run mode
