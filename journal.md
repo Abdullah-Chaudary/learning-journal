@@ -683,3 +683,4 @@
 - 2026-12-08 02:33 - docs: revise intro paragraph
 - 2026-12-08 03:25 - notes: summarize conference talk
 - 2026-12-08 18:00 - fix: restore missing import
+- 2026-12-08 19:12 - build: parallelize build steps
