@@ -684,3 +684,4 @@
 - 2026-12-08 03:25 - notes: summarize conference talk
 - 2026-12-08 18:00 - fix: restore missing import
 - 2026-12-08 19:12 - build: parallelize build steps
+- 2026-12-08 19:38 - refactor: split large function into parts
