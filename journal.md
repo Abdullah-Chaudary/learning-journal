@@ -685,3 +685,4 @@
 - 2026-12-08 18:00 - fix: restore missing import
 - 2026-12-08 19:12 - build: parallelize build steps
 - 2026-12-08 19:38 - refactor: split large function into parts
+- 2026-12-08 20:34 - feat: log structured events
