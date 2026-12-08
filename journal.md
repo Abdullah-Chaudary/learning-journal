@@ -678,3 +678,4 @@
 - 2026-12-05 15:07 - refactor: consolidate type guards
 - 2026-12-05 16:01 - chore: bump base image tag
 - 2026-12-06 08:57 - fix: handle missing keys gracefully
+- 2026-12-08 01:23 - docs: expand comment coverage
