@@ -688,3 +688,4 @@
 - 2026-12-08 20:34 - feat: log structured events
 - 2026-12-08 21:52 - test: confirm sorting is stable
 - 2026-12-08 22:20 - style: fix heading hierarchy
+- 2026-12-08 23:11 - style: sort imports alphabetically
