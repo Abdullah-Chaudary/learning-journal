@@ -687,3 +687,4 @@
 - 2026-12-08 19:38 - refactor: split large function into parts
 - 2026-12-08 20:34 - feat: log structured events
 - 2026-12-08 21:52 - test: confirm sorting is stable
+- 2026-12-08 22:20 - style: fix heading hierarchy
