@@ -690,3 +690,4 @@
 - 2026-12-08 22:20 - style: fix heading hierarchy
 - 2026-12-08 23:11 - style: sort imports alphabetically
 - 2026-12-08 23:57 - feat: add interactive prompt flow
+- 2026-12-09 00:35 - fix: avoid stale cache reads
