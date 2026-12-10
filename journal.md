@@ -692,3 +692,4 @@
 - 2026-12-08 23:57 - feat: add interactive prompt flow
 - 2026-12-09 00:35 - fix: avoid stale cache reads
 - 2026-12-10 01:22 - refactor: drop dead code
+- 2026-12-10 02:42 - style: align table columns
