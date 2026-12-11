@@ -696,3 +696,4 @@
 - 2026-12-10 03:56 - perf: cache repeated lookups
 - 2026-12-10 04:57 - notes: compare two library approaches
 - 2026-12-11 00:55 - wip: checkpoint current work
+- 2026-12-11 01:52 - fix: handle missing keys gracefully
