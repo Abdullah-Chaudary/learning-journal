@@ -704,3 +704,4 @@
 - 2026-12-11 07:01 - style: sort imports alphabetically
 - 2026-12-12 03:47 - chore: remove stale TODOs
 - 2026-12-12 04:54 - docs: add troubleshooting section
+- 2026-12-12 05:24 - feat: add config validation helper
