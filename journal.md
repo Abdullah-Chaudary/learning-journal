@@ -705,3 +705,4 @@
 - 2026-12-12 03:47 - chore: remove stale TODOs
 - 2026-12-12 04:54 - docs: add troubleshooting section
 - 2026-12-12 05:24 - feat: add config validation helper
+- 2026-12-12 06:28 - test: add regression test for #123
