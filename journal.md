@@ -702,3 +702,4 @@
 - 2026-12-11 05:19 - wip: sync local branch state
 - 2026-12-11 06:19 - refactor: standardize log formatting
 - 2026-12-11 07:01 - style: sort imports alphabetically
+- 2026-12-12 03:47 - chore: remove stale TODOs
