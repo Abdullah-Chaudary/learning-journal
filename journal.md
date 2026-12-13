@@ -708,3 +708,4 @@
 - 2026-12-12 06:28 - test: add regression test for #123
 - 2026-12-12 06:59 - docs: link related topics
 - 2026-12-13 02:28 - perf: cache repeated lookups
+- 2026-12-13 03:48 - docs: record debugging session notes
