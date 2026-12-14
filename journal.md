@@ -717,3 +717,4 @@
 - 2026-12-14 01:45 - docs: draft chapter on error handling
 - 2026-12-14 02:44 - test: assert no side effects
 - 2026-12-14 04:01 - fix: reset state between runs
+- 2026-12-14 04:54 - wip: commit checkpoint before revert
