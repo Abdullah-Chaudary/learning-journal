@@ -715,3 +715,4 @@
 - 2026-12-14 00:38 - refactor: consolidate type guards
 - 2026-12-14 01:09 - fix: prevent double submission
 - 2026-12-14 01:45 - docs: draft chapter on error handling
+- 2026-12-14 02:44 - test: assert no side effects
