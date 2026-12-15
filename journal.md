@@ -721,3 +721,4 @@
 - 2026-12-15 07:25 - test: test retry backoff behavior
 - 2026-12-15 07:54 - feat: add config validation helper
 - 2026-12-15 09:05 - perf: preallocate buffers
+- 2026-12-15 09:40 - notes: draft interview cheat sheet
