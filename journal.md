@@ -720,3 +720,4 @@
 - 2026-12-14 04:54 - wip: commit checkpoint before revert
 - 2026-12-15 07:25 - test: test retry backoff behavior
 - 2026-12-15 07:54 - feat: add config validation helper
+- 2026-12-15 09:05 - perf: preallocate buffers
