@@ -722,3 +722,4 @@
 - 2026-12-15 07:54 - feat: add config validation helper
 - 2026-12-15 09:05 - perf: preallocate buffers
 - 2026-12-15 09:40 - notes: draft interview cheat sheet
+- 2026-12-15 10:04 - feat: expose new utility function
