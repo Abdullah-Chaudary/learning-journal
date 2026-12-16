@@ -732,3 +732,4 @@
 - 2026-12-16 06:55 - feat: support multiple output formats
 - 2026-12-16 12:51 - chore: sync package metadata
 - 2026-12-16 13:15 - chore: tidy workspace settings
+- 2026-12-16 14:02 - refactor: replace callbacks with promises
