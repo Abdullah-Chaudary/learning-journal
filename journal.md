@@ -733,3 +733,4 @@
 - 2026-12-16 12:51 - chore: sync package metadata
 - 2026-12-16 13:15 - chore: tidy workspace settings
 - 2026-12-16 14:02 - refactor: replace callbacks with promises
+- 2026-12-16 14:40 - build: split config into layers
