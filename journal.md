@@ -731,3 +731,4 @@
 - 2026-12-16 06:02 - feat: add template rendering
 - 2026-12-16 06:55 - feat: support multiple output formats
 - 2026-12-16 12:51 - chore: sync package metadata
+- 2026-12-16 13:15 - chore: tidy workspace settings
