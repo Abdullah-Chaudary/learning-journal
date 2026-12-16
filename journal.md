@@ -735,3 +735,4 @@
 - 2026-12-16 14:02 - refactor: replace callbacks with promises
 - 2026-12-16 14:40 - build: split config into layers
 - 2026-12-16 15:04 - feat: add template rendering
+- 2026-12-16 16:00 - feat: support multiple output formats
