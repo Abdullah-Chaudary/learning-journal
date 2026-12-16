@@ -726,3 +726,4 @@
 - 2026-12-15 11:16 - feat: implement incremental backups
 - 2026-12-16 02:40 - chore: sync package metadata
 - 2026-12-16 03:10 - chore: tidy workspace settings
+- 2026-12-16 03:54 - refactor: replace callbacks with promises
