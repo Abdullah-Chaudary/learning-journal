@@ -738,3 +738,4 @@
 - 2026-12-16 16:00 - feat: support multiple output formats
 - 2026-12-16 16:37 - refactor: tidy up module boundaries
 - 2026-12-16 17:47 - chore: consolidate config files
+- 2026-12-17 12:30 - feat: scaffold new module skeleton
