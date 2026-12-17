@@ -740,3 +740,4 @@
 - 2026-12-16 17:47 - chore: consolidate config files
 - 2026-12-17 12:30 - feat: scaffold new module skeleton
 - 2026-12-17 13:40 - style: normalize string quoting
+- 2026-12-17 14:54 - docs: polish changelog entries
