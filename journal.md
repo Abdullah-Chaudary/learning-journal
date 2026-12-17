@@ -741,3 +741,4 @@
 - 2026-12-17 12:30 - feat: scaffold new module skeleton
 - 2026-12-17 13:40 - style: normalize string quoting
 - 2026-12-17 14:54 - docs: polish changelog entries
+- 2026-12-17 16:13 - refactor: simplify branching logic
