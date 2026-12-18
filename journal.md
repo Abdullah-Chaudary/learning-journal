@@ -745,3 +745,4 @@
 - 2026-12-17 16:39 - test: simulate slow network
 - 2026-12-18 08:30 - security: rotate stored secrets
 - 2026-12-18 08:55 - style: normalize string quoting
+- 2026-12-18 09:19 - wip: mid-way through migration
