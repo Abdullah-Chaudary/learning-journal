@@ -751,3 +751,4 @@
 - 2026-12-20 14:18 - chore: final cleanup pass
 - 2026-12-20 15:25 - chore: tidy workspace settings
 - 2026-12-20 15:55 - fix: guard against division by zero
+- 2026-12-20 16:53 - style: align table columns
