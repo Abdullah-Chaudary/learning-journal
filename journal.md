@@ -749,3 +749,4 @@
 - 2026-12-18 10:36 - chore: adopt new lint preset
 - 2026-12-20 13:26 - feat: implement rate limiter
 - 2026-12-20 14:18 - chore: final cleanup pass
+- 2026-12-20 15:25 - chore: tidy workspace settings
