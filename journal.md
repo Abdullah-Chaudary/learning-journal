@@ -747,3 +747,4 @@
 - 2026-12-18 08:55 - style: normalize string quoting
 - 2026-12-18 09:19 - wip: mid-way through migration
 - 2026-12-18 10:36 - chore: adopt new lint preset
+- 2026-12-20 13:26 - feat: implement rate limiter
