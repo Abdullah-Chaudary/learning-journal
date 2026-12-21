@@ -755,3 +755,4 @@
 - 2026-12-21 11:13 - style: normalize indent width
 - 2026-12-21 12:19 - style: tidy blank lines
 - 2026-12-21 12:45 - test: add regression test for #123
+- 2026-12-21 13:16 - fix: skip empty files during scan
