@@ -752,3 +752,4 @@
 - 2026-12-20 15:25 - chore: tidy workspace settings
 - 2026-12-20 15:55 - fix: guard against division by zero
 - 2026-12-20 16:53 - style: align table columns
+- 2026-12-21 11:13 - style: normalize indent width
