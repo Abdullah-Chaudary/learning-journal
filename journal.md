@@ -766,3 +766,4 @@
 - 2026-12-23 14:37 - fix: adjust sorting for locale
 - 2026-12-23 14:57 - style: simplify ternaries
 - 2026-12-23 16:02 - feat: add settings persistence
+- 2026-12-23 17:02 - chore: prune unused deps
