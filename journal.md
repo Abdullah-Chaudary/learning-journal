@@ -758,3 +758,4 @@
 - 2026-12-21 13:16 - fix: skip empty files during scan
 - 2026-12-22 09:03 - refactor: tidy up module boundaries
 - 2026-12-23 10:17 - refactor: reduce duplicated logic
+- 2026-12-23 11:35 - chore: remove stale TODOs
