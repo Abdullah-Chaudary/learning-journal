@@ -760,3 +760,4 @@
 - 2026-12-23 10:17 - refactor: reduce duplicated logic
 - 2026-12-23 11:35 - chore: remove stale TODOs
 - 2026-12-23 12:14 - build: cache intermediate artifacts
+- 2026-12-23 12:56 - feat: expose new utility function
