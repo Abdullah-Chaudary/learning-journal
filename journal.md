@@ -765,3 +765,4 @@
 - 2026-12-23 14:15 - perf: preallocate buffers
 - 2026-12-23 14:37 - fix: adjust sorting for locale
 - 2026-12-23 14:57 - style: simplify ternaries
+- 2026-12-23 16:02 - feat: add settings persistence
