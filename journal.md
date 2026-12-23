@@ -762,3 +762,4 @@
 - 2026-12-23 12:14 - build: cache intermediate artifacts
 - 2026-12-23 12:56 - feat: expose new utility function
 - 2026-12-23 13:26 - feat: add pagination support
+- 2026-12-23 14:15 - perf: preallocate buffers
