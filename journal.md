@@ -767,3 +767,4 @@
 - 2026-12-23 14:57 - style: simplify ternaries
 - 2026-12-23 16:02 - feat: add settings persistence
 - 2026-12-23 17:02 - chore: prune unused deps
+- 2026-12-24 09:06 - feat: introduce caching layer
