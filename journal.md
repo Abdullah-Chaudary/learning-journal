@@ -771,3 +771,4 @@
 - 2026-12-24 10:17 - fix: retry failed HTTP requests
 - 2026-12-24 11:30 - docs: rewrite getting-started guide
 - 2026-12-24 12:46 - chore: bump dependency versions
+- 2026-12-24 13:50 - feat: support multiple output formats
