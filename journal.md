@@ -769,3 +769,4 @@
 - 2026-12-23 17:02 - chore: prune unused deps
 - 2026-12-24 09:06 - feat: introduce caching layer
 - 2026-12-24 10:17 - fix: retry failed HTTP requests
+- 2026-12-24 11:30 - docs: rewrite getting-started guide
