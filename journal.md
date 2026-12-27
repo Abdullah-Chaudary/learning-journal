@@ -781,3 +781,4 @@
 - 2026-12-27 13:39 - test: test retry backoff behavior
 - 2026-12-27 14:43 - test: cover empty-input scenarios
 - 2026-12-27 15:05 - fix: patch race condition in cache
+- 2026-12-27 16:22 - docs: rewrite getting-started guide
