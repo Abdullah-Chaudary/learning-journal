@@ -780,3 +780,4 @@
 - 2026-12-27 12:21 - fix: correct off-by-one in index loop
 - 2026-12-27 13:39 - test: test retry backoff behavior
 - 2026-12-27 14:43 - test: cover empty-input scenarios
+- 2026-12-27 15:05 - fix: patch race condition in cache
