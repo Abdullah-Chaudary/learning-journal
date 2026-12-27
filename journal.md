@@ -776,3 +776,4 @@
 - 2026-12-26 12:21 - fix: avoid stale cache reads
 - 2026-12-27 09:54 - test: reproduce reported bug
 - 2026-12-27 11:03 - style: normalize string quoting
+- 2026-12-27 11:54 - feat: add settings persistence
