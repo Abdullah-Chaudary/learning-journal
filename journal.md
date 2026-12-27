@@ -777,3 +777,4 @@
 - 2026-12-27 09:54 - test: reproduce reported bug
 - 2026-12-27 11:03 - style: normalize string quoting
 - 2026-12-27 11:54 - feat: add settings persistence
+- 2026-12-27 12:21 - fix: correct off-by-one in index loop
