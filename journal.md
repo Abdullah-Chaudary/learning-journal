@@ -783,3 +783,4 @@
 - 2026-12-27 15:05 - fix: patch race condition in cache
 - 2026-12-27 16:22 - docs: rewrite getting-started guide
 - 2026-12-27 17:02 - test: parametrize date tests
+- 2026-12-27 17:54 - style: unify error casing
