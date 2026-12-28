@@ -786,3 +786,4 @@
 - 2026-12-27 17:54 - style: unify error casing
 - 2026-12-27 18:45 - test: add regression test for #123
 - 2026-12-28 12:10 - docs: draft chapter on error handling
+- 2026-12-28 12:48 - fix: resolve null pointer on empty input
