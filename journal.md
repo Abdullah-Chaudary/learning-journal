@@ -790,3 +790,4 @@
 - 2026-12-28 13:47 - chore: adopt new lint preset
 - 2026-12-28 14:37 - docs: expand FAQ coverage
 - 2026-12-28 15:47 - notes: outline weekend study plan
+- 2026-12-28 16:50 - fix: escape special chars in output
