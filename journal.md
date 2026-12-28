@@ -788,3 +788,4 @@
 - 2026-12-28 12:10 - docs: draft chapter on error handling
 - 2026-12-28 12:48 - fix: resolve null pointer on empty input
 - 2026-12-28 13:47 - chore: adopt new lint preset
+- 2026-12-28 14:37 - docs: expand FAQ coverage
