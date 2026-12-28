@@ -791,3 +791,4 @@
 - 2026-12-28 14:37 - docs: expand FAQ coverage
 - 2026-12-28 15:47 - notes: outline weekend study plan
 - 2026-12-28 16:50 - fix: escape special chars in output
+- 2026-12-28 17:46 - docs: update contribution guidelines
