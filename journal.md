@@ -795,3 +795,4 @@
 - 2026-12-29 13:19 - feat: log structured events
 - 2026-12-29 14:16 - chore: update license header
 - 2026-12-29 14:59 - test: assert no side effects
+- 2026-12-29 16:05 - feat: implement incremental backups
