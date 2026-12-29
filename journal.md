@@ -793,3 +793,4 @@
 - 2026-12-28 16:50 - fix: escape special chars in output
 - 2026-12-28 17:46 - docs: update contribution guidelines
 - 2026-12-29 13:19 - feat: log structured events
+- 2026-12-29 14:16 - chore: update license header
