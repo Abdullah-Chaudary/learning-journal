@@ -803,3 +803,4 @@
 - 2026-12-30 16:54 - notes: record reading list update
 - 2026-12-30 17:53 - security: tighten file permissions
 - 2026-12-30 18:54 - test: snapshot serializer output
+- 2026-12-30 20:13 - style: harmonize comment style
