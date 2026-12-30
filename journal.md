@@ -799,3 +799,4 @@
 - 2026-12-30 12:49 - chore: reorganize docs folder
 - 2026-12-30 13:47 - chore: adopt new lint preset
 - 2026-12-30 14:30 - notes: capture meeting takeaways
+- 2026-12-30 15:41 - wip: partial implementation of filter
