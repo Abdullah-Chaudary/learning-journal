@@ -797,3 +797,4 @@
 - 2026-12-29 14:59 - test: assert no side effects
 - 2026-12-29 16:05 - feat: implement incremental backups
 - 2026-12-30 12:49 - chore: reorganize docs folder
+- 2026-12-30 13:47 - chore: adopt new lint preset
