@@ -800,3 +800,4 @@
 - 2026-12-30 13:47 - chore: adopt new lint preset
 - 2026-12-30 14:30 - notes: capture meeting takeaways
 - 2026-12-30 15:41 - wip: partial implementation of filter
+- 2026-12-30 16:54 - notes: record reading list update
