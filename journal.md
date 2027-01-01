@@ -805,3 +805,4 @@
 - 2026-12-30 18:54 - test: snapshot serializer output
 - 2026-12-30 20:13 - style: harmonize comment style
 - 2026-12-31 11:00 - notes: draft interview cheat sheet
+- 2027-01-01 09:24 - style: align chained calls
