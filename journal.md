@@ -807,3 +807,4 @@
 - 2026-12-31 11:00 - notes: draft interview cheat sheet
 - 2027-01-01 09:24 - style: align chained calls
 - 2027-01-01 09:47 - refactor: streamline initialization flow
+- 2027-01-01 10:56 - perf: skip redundant checks
